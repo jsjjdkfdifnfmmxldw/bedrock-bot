@@ -1,0 +1,18 @@
+{
+  "name": "donutsmp-bots",
+  "version": "4.0.0",
+  "description": "DonutSMP join-and-reconnect controller for 3 Bedrock + 2 Java accounts, one dashboard, optional Discord control",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.61.0",
+    "discord.js": "^14.14.1",
+    "express": "^4.19.2",
+    "mineflayer": "^4.0.0"
+  }
+}
